@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shohel Ahmed </h1>
-<h3 align="center">Passionate Developer | AI Enthusiast | Full Stack Engineer</h3>
+<h3 align="center">Full Stack Developer | AI Engineer</h3>
 
 <h2 align="left">About me:</h2>
 
