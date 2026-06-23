@@ -6,9 +6,9 @@
 I am an enthusiastic developer with a problem-solving mindset, specializing in building intelligent applications using modern web technologies and AI. Always eager to learn and explore new paradigms, including Agentic AI and RAG architectures!
 
 - I’m currently focusing on **Full Stack Web Development & Generative AI**
-- 🧠 Deeply interested in **AI Architectures, Agentic AI & RAG**
-- 💬 Ask me about **React, Node.js, Next.js, and Python**
-- 📫 How to reach me: contact@shohel.in
+- Deeply interested in **AI Architectures, Agentic AI & RAG**
+- Ask me about **React, Node.js, Next.js, and Python**
+- How to reach me: connect@shohel.in
 
 ### Languages and Tools:
 <p align="left">
