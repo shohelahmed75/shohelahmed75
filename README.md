@@ -33,5 +33,5 @@ I am an enthusiastic developer with a problem-solving mindset, specializing in b
 
 ## GitHub Statistics:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shohelahmed75&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shohelahmed75&show_icons=true&theme=tokyonight)
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=shohelahmed75&theme=tokyonight)](https://github.com/shohelahmed75)
