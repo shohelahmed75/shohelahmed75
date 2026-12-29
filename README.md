@@ -65,9 +65,9 @@ I build full-stack web products and AI systems, from the database to the interfa
   <tr>
     <td><b>Databases</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/MongoDB-20232a?style=flat-square&logo=mongodb" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/MySQL-20232a?style=flat-square&logo=mysql" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MySQL-20232a?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/Firebase-20232a?style=flat-square&logo=firebase" alt="Firebase" />
     </td>
   </tr>
